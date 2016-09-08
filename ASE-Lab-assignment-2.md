@@ -32,4 +32,46 @@ https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab2/Documentation/
 
 https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab2/Documentation/Validation_for_email_data.png
 
+-> validation for password length
+
+https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab2/Documentation/validation_for_password_length.png
+
+-> terms and conditions for registration
+
+https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab2/Documentation/Registration_terms_and_conditions.png
+
+->It saves the user login details in local storage
+
+https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab2/Documentation/Local_Storage_on%20chrome.png
+
+-> logging to website
+
+https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab2/Documentation/Logging_to_website.png
+
+-> Unsuccessful login alert
+
+https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab2/Documentation/unsuccessful_login_alert.png
+
+-> Home page with google map integration
+
+https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab2/Documentation/Home_page.png
+
+-> Auto complete feature enables in search
+
+https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab2/Documentation/Auto_complete_search.png
+
+-> Home page with temperature results
+
+https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab2/Documentation/Home_page_results.png
+
+
+Following are the wireframes for the created website
+
+https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab2/Documentation/Wireframe%20for%20login%20page.vsdx
+
+https://github.com/ramgopalm/ASE-lab-ssignments/blob/master/Lab2/Documentation/Wireframe%20for%20registration%20page.vsdx
+
+https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab2/Documentation/Wireframe%20for%20home%20page.vsdx
+
+
 
