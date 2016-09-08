@@ -24,7 +24,7 @@ Flow of the created webpage with screenshots.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab2/Documentation/Registering_user.png)
 
--> Data entry validations also included in the code. If user fails to enter any value, then a pop up will comeout .
+-> Data entry validations also included in the code. If user fails to enter any value, then a pop up will comeou
 
 https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab2/Documentation/validation_for_name_date.png
 
