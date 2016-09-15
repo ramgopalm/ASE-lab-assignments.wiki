@@ -1,3 +1,13 @@
+1. Create Login to your application using Social login by using any of the OAuth 2.0
+Service from Social Networking Service Providers like (Facebook, Google, LinkedIn,
+Yahoo, Twitter, Instagram, etc.)
+2. Create a Mashup application using at least Two Web Services (refer to the web services
+from the following link). One of them should be from the list of knowledge services.
+3. Application should have good UI/UX. Design a good UI using a wireframe tool.
+4. Code validation using JSLint
+
+I have used oauth authorisations of facebook and google. For mashups, I have used Clarifai knowledge service and Google text-to-speech API.Following steps describe the flow of the assignment tasks.
+
 This the index page for the assignment.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab3/Documentation/Login_Page.png)
