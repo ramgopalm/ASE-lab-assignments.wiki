@@ -54,3 +54,14 @@ Below is the index page after clicking on singnout.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab3/Documentation/Signout_redirection_to_home_page.png)
 
+Following are the wireframes of the site
+
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab3/Documentation/wireframe_for_index_page.vsdx)
+
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab3/Documentation/wireframe_for_home_page.vsdx)
+
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab3/Documentation/wireframe_for_results_page.vsdx)
+
+Validated the javascript code through JSLint
+
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab3/Documentation/JSLint_code_validation.png)
