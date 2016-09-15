@@ -40,6 +40,7 @@ Below screenshot describes the mashup of 2 web services clarifai and text to spe
 
 Following is the link for video that shows the exact output of mashup of 2 web services. Since audio can't be captured through screenshot, I have included video to demonstrate the mashup.
 
+Link for the video demonstration of mashup --> https://www.dropbox.com/home/ASE_lab3?preview=Mashup+demonstration+video.mp4
 
 Below is one more example of the mashup.
 
