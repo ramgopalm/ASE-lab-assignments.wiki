@@ -3,10 +3,10 @@
 
 
 **Assignment:**
+
 • Create an Android App that uses any API of choice from the following page
-https://docs.google.com/spreadsheets/d/1-
-osa22tMVyigo4Sya5HMBY0D3l_Kks9fLtXokPWQCEk/edit?ts=57bb57f2#gid=197338
-6343
+https://docs.google.com/spreadsheets/d/1-osa22tMVyigo4Sya5HMBY0D3l_Kks9fLtXokPWQCEk/edit?ts=57bb57f2#gid=1973386343
+
 • The app must have a login page and on successful login it must take the user to the web
 service interaction page.
 
@@ -17,40 +17,41 @@ service interaction page.
 
 
 **Navigation flow:**
-1. Below is the installed application 'Google Places'
 
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab4/Documentation/Installed_App.png)
+•  Below is the installed application 'Google Places'
 
-2. Login page which contains fields to enter both username and password.
+ ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab4/Documentation/Installed_App.png)
 
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab4/Documentation/Login_page.png)
+•  Login page which contains fields to enter both username and password.
 
-3. Both username and password should be filled. If any of the field is empty, then a message 'Wrong Credentials' will be displayed.
+ ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab4/Documentation/Login_page.png)
+
+•  Both username and password should be filled. If any of the field is empty, then a message 'Wrong Credentials' will be displayed.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab4/Documentation/Wrong_credentials_Without_Details.png)
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab4/Documentation/Wrong_credentials.png)
 
-4. username is 'Google' and password is 'Google'
+•  username is 'Google' and password is 'Google'
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab4/Documentation/Login_with_credentials.png)
 
-5. If both username and password matches with the above data then the application will navigate to google places page.
+•  If both username and password matches with the above data then the application will navigate to google places page.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab4/Documentation/Google_places_page.png)
 
-6. Then by clicking on "Launch Places API Picker" page will be redirected to google maps navigation page
+•  Then by clicking on "Launch Places API Picker" page will be redirected to google maps navigation page
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab4/Documentation/Google_map_view.png)
 
-7. By moving the map to the required location, one can see places in surroundings. 
+•  By moving the map to the required location, one can see places in surroundings. 
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab4/Documentation/Moving_map_for_location.png)
 
-8. Click on any place in map and select the place.
+•  Click on any place in map and select the place.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab4/Documentation/Place_selection.png)
 
-9. After selecting the place, information of that place will be displayed.
+•  After selecting the place, information of that place will be displayed.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab4/Documentation/Place_Details_display.png)
