@@ -55,3 +55,9 @@ service interaction page.
 •  After selecting the place, information of that place will be displayed.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab4/Documentation/Place_Details_display.png)
+
+
+
+• **References:**
+
+http://www.truiton.com/2015/04/using-new-google-places-api-android/
