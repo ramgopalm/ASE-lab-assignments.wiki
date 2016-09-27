@@ -1,8 +1,8 @@
 # Lab Assignment-5
 
-**Name**: **Sri Sai Narayana Ram Gopal Mangena **
-**Student ID**: **16230843**
-**Class ID**: **29**
+**Name: Sri Sai Narayana Ram Gopal Mangena **
+**Student ID: 16230843**
+**Class ID: 29**
 
 
 **Objective :**
@@ -16,7 +16,7 @@ The main objective of this assignment is to create an ionic application. This ap
 
 Below are the screenshots that describe the flow of the application.
 
-* Following screenshots correspond to web application
+* Following screenshots correspond to ### **web application**
 
 * Login page of the application. 
 
@@ -55,7 +55,7 @@ Below are the screenshots that describe the flow of the application.
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab5/Documentation/Satellite_view.png)
 
 
-* Following screenshots correspond to Android
+* Following screenshots correspond to **### Android**
 
 * Login page of the application.
 
