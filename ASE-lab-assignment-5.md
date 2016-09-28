@@ -1,12 +1,14 @@
 # Lab Assignment-5
 
 **Name: Sri Sai Narayana Ram Gopal Mangena **
+
 **Student ID: 16230843**
+
 **Class ID: 29**
 
 
 **Objective :**
-The main objective of this assignment is to create an ionic application. This application helps to find the near by restaurants and their details including maps.
+The main objective of this assignment is to create an ionic application. This application helps to find the near by restaurants and their details including maps. This application uses google places, Geo-location of the user and google maps.By using Geo-location of the user, application searches for the nearby restaurants and displays its details.These details contains address, phone number, images and google maps.
 
 
 **Assignment:**
@@ -67,11 +69,11 @@ Below are the screenshots that describe the flow of the application.
 
 * Applications gives alert message, if either username and password are not correct. Application alerts if either username and password fields are empty.
 
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab5/Documentation/android_login_page_validations_error.PNG)
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab5/Documentation/android_login_page_error.PNG)
 
 * Username and password of this application are "Admin" and "Admin". 
 
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab5/Documentation/Android_login_page_with_login_Details.PNG)
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab5/Documentation/Android_login_page_with_credentials.PNG)
 
 * By clicking on login, application navigates to home page. Below is the screenshot of the home page. It contains details of all the nearby restaurents with distance from current location.
 
