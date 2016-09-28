@@ -104,3 +104,6 @@ Below are the screenshots that describe the flow of the application.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab5/Documentation/android_home_page_maps_Satellite.PNG)
 
+* Following image displays the testcases for the given application and their results
+
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab5/Documentation/Testcases_image.PNG)
