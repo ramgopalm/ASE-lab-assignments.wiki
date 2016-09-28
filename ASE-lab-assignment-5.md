@@ -1,10 +1,11 @@
 # Lab Assignment-5
 
-**Name: Sri Sai Narayana Ram Gopal Mangena **
 
-**Student ID: 16230843**
+Name: Sri Sai Narayana Ram Gopal Mangena 
 
-**Class ID: 29**
+Student ID: 16230843
+
+Class ID: 29
 
 
 **Objective :**
