@@ -115,3 +115,14 @@ Below are the screenshots that describe the flow of the application.
 * Following image displays the testcases for the given application and their results
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab5/Documentation/Testcases_image.PNG)
+
+## References:
+
+http://ionicframework.com/docs/
+
+https://developers.google.com/places/
+
+https://developers.google.com/maps/
+
+http://stackoverflow.com/
+
