@@ -104,6 +104,14 @@ Below are the screenshots that describe the flow of the application.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab5/Documentation/android_home_page_maps_Satellite.PNG)
 
+* Following are the wireframes for login page, registration page and home page.
+
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab5/Documentation/Wireframe_login_page.PNG)
+
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab5/Documentation/Wireframe_registration_page.PNG)
+
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab5/Documentation/Wireframe_home_page.PNG)
+
 * Following image displays the testcases for the given application and their results
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab5/Documentation/Testcases_image.PNG)
