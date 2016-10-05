@@ -6,7 +6,15 @@ Student ID: 16230843
 
 Class ID: 29
 
-**Objective **: The main objective of this assignment is to create an android application. This application contains login page,registration page and google maps page. Login page with regular login and by clicking on "SignUp" button, application will be redirected to registration page. Registration will accept an image from gallery and image from camera. It also populates the address of the user based on location.After registering account, application will be redirected to google maps where the user's location will be displayed along with the selected image in registration page.
+### Assignment: 
+Create a signup page with Basic details like First name, Last name, Image, Address etc.
+Image should be populated by using Camera or Gallery.
+Address should be populated using Location Manager.
+After Signup, show an Activity named “Home” which has a Map with Custom Marker (Use
+the image from Signup form) at current location.
+
+### Objective : 
+The main objective of this assignment is to create an android application. This application contains login page,registration page and google maps page. Login page with regular login and by clicking on "SignUp" button, application will be redirected to registration page. Registration will accept an image from gallery and image from camera. It also populates the address of the user based on location.After registering account, application will be redirected to google maps where the user's location will be displayed along with the selected image in registration page.
 
 Following screenshots will explain the flow of the application.
 
