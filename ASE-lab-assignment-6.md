@@ -79,3 +79,7 @@ https://developers.google.com/maps/
 https://github.com/googlesamples/android-play-location/tree/master/LocationAddress
 
 http://stackoverflow.com/
+
+http://www.tutorialspoint.com/android/android_camera.htm
+
+Class tutorial on Gooogle Maps Application
