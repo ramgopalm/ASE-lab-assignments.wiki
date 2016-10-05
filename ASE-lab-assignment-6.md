@@ -72,3 +72,10 @@ Following screenshots will explain the flow of the application.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab6/Documentation/Map_page_with_image_further_zoomin.png)
 
+### References: 
+
+https://developers.google.com/maps/
+
+https://github.com/googlesamples/android-play-location/tree/master/LocationAddress
+
+http://stackoverflow.com/
