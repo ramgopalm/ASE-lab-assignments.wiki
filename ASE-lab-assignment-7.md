@@ -118,11 +118,22 @@ By clicking on "get your coordinates" button, application will return coordinate
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/Android_restaurant_on_map_satellite_view.png)
 
+* Following results are obtained after testing the website using yslow. Each screenshot correspond to each html page in the application.
 
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/Yslow_Login.png)
 
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/Yslow_Registration.png)
+
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/Yslow_Geolocation.png)
+
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/Yslow_Restaurants.png)
+
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/Yslow_Restaurants.png)
 
 
 ## References:
+
+http://ngcordova.com/docs/plugins/
 
 http://ionicframework.com/docs/
 
