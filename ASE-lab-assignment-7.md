@@ -44,7 +44,8 @@ Below are the screenshots that describe the flow of the application.
  
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/web_registration_page_with_details.png)
 
-* By clicking on login from login page or after creating account, application navigates to geolocation page. Below is the screenshot of the geolocation page. ## This is the implementation of geolocation cardova plugin. 
+* By clicking on login from login page or after creating account, application navigates to geolocation page. Below is the screenshot of the geolocation page. 
+### This is the implementation of geolocation cardova plugin. 
 By clicking on "get your coordinates" button, application will return coordinates of the user.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/web_geolocation_page.png)
@@ -67,65 +68,59 @@ By clicking on "get your coordinates" button, application will return coordinate
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/web_restaurant_on_map.png)
 
-* Satellite view of the google map including restaurant.
-
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab5/Documentation/Satellite_view.png)
-
 # Android
 
 * Following screenshots correspond to Android
 
 * Login page of the application.
 
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab5/Documentation/android_login_page.png)
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/Android_login.png)
 
 * Registration page of the application. By clicking on registration button on home page, application navigates to registration page.
 
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab5/Documentation/android_reg_page.PNG)
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/Android_Registration.png)
+
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/Android_Registration_with_details.png)
 
 * Applications gives alert message, if either username and password are not correct. Application alerts if either username and password fields are empty.
 
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab5/Documentation/android_login_page_error.PNG)
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/Android_login_error.png)
 
 * Username and password of this application are "Admin" and "Admin". 
 
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab5/Documentation/Android_login_page_with_credentials.PNG)
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/Android_login_with_credentials.png)
 
-* By clicking on login, application navigates to home page. Below is the screenshot of the home page. It contains details of all the nearby restaurents with distance from current location.
+* By clicking on login from login page or after creating account, application navigates to geolocation page. Below is the screenshot of the geolocation page. 
+### This is the implementation of geolocation cardova plugin. 
+By clicking on "get your coordinates" button, application will return coordinates of the user.
 
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab5/Documentation/android_home_page.PNG)
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/Android_geolocation.png)
 
-* Home page contains 2 tabs, "Restaurants" and "Today's Lunch".
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/Android_geolocation_coordinates.png)
 
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab5/Documentation/android_home_page_favs.PNG)
+* Then by clicking on "Get near by restaurants" button, application will be redirected to home page that contains all the restaurants near by. This is the ionic implementation from assignment 5.
+
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/Android_nearby_restaurants.png)
 
 * By clicking on a particular restaurant, it displays restaurant details.
 
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab5/Documentation/android_home_page_mikes.PNG)
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/Android_restaurant_Details.png)
 
 * By clicking on pictures, it extracts images related to that restaurant.
 
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab5/Documentation/android_home_page_mikes_image.PNG)
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/Android_restaurant_pics.png)
 
 * By clicking on directions, it provides the google location of the restaurant.
 
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab5/Documentation/android_home_page_mikes_map.PNG)
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/Android_restaurant_on_map.png)
 
 * Satellite view of the google map including restaurant.
 
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab5/Documentation/android_home_page_maps_Satellite.PNG)
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/Android_restaurant_on_map_satellite_view.png)
 
-* Following are the wireframes for login page, registration page and home page.
 
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab5/Documentation/Wireframe_login_page.PNG)
 
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab5/Documentation/Wireframe_registration_page.PNG)
 
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab5/Documentation/Wireframe_home_page.PNG)
-
-* Following image displays the testcases for the given application and their results
-
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab5/Documentation/Testcases_image.PNG)
 
 ## References:
 
