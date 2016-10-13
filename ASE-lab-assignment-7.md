@@ -10,13 +10,15 @@ Class ID: 29
 **Assignment:**
 
 Extend your application created in Lab tutorial 5 with the following:
- Use at least one cordova plugin related to your project
- Use Yslow to analyse the performance of all your htmls
- Deploy your application to your android device
+*  Use at least one cordova plugin related to your project
+*  Use Yslow to analyse the performance of all your htmls
+*  Deploy your application to your android device
 
 **Objective :**
 
-The main objective of this assignment is use a ngcordova plugin for lab assignment 5. I have used ngcordova Geolocation  plugin.Lab 5 application helps to find the near by restaurants and their details including maps. This application uses google places, Geo-location of the user and google maps.By using Geo-location of the user, application searches for the nearby restaurants and displays its details.These details contains address, phone number, images and google maps.
+The main objective of this assignment is use a ngcordova plugin for existing lab assignment 5. 
+## Implemented ngcordova Geolocation  plugin along with lab assignment 5
+Lab 5 application helps to find the near by restaurants and their details including maps.This application uses google places, Geo-location of the user and google maps.By using Geo-location of the user, application searches for the nearby restaurants and displays its details.These details contains address, phone number, images and google maps.
 
 Below are the screenshots that describe the flow of the application.
 
