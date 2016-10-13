@@ -17,7 +17,7 @@ Extend your application created in Lab tutorial 5 with the following:
 **Objective :**
 
 The main objective of this assignment is use a ngcordova plugin for existing lab assignment 5. 
-## Implemented ngcordova Geolocation  plugin along with lab assignment 5
+### Implemented ngcordova Geolocation  plugin along with lab assignment 5
 Lab 5 application helps to find the near by restaurants and their details including maps.This application uses google places, Geo-location of the user and google maps.By using Geo-location of the user, application searches for the nearby restaurants and displays its details.These details contains address, phone number, images and google maps.
 
 Below are the screenshots that describe the flow of the application.
@@ -47,7 +47,9 @@ Below are the screenshots that describe the flow of the application.
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/web_registration_page_with_details.png)
 
 * By clicking on login from login page or after creating account, application navigates to geolocation page. Below is the screenshot of the geolocation page. 
-**This is the implementation of geolocation cardova plugin. **
+
+## This is the implementation of geolocation cardova plugin.
+
 By clicking on "get your coordinates" button, application will return coordinates of the user.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/web_geolocation_page.png)
@@ -93,7 +95,9 @@ By clicking on "get your coordinates" button, application will return coordinate
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/Android_login_with_credentials.png)
 
 * By clicking on login from login page or after creating account, application navigates to geolocation page. Below is the screenshot of the geolocation page. 
+
 ### This is the implementation of geolocation cardova plugin. 
+
 By clicking on "get your coordinates" button, application will return coordinates of the user.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/Android_geolocation.png)
@@ -120,7 +124,7 @@ By clicking on "get your coordinates" button, application will return coordinate
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/Android_restaurant_on_map_satellite_view.png)
 
-* Following results are obtained after testing the website using yslow. Each screenshot correspond to each html page in the application.
+### Following results are obtained after testing the website using yslow. Each screenshot correspond to each html page in the application.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/Yslow_Login.png)
 
