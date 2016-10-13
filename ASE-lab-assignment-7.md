@@ -47,7 +47,7 @@ Below are the screenshots that describe the flow of the application.
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/web_registration_page_with_details.png)
 
 * By clicking on login from login page or after creating account, application navigates to geolocation page. Below is the screenshot of the geolocation page. 
-### This is the implementation of geolocation cardova plugin. 
+**This is the implementation of geolocation cardova plugin. **
 By clicking on "get your coordinates" button, application will return coordinates of the user.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab7/Documentation/web_geolocation_page.png)
