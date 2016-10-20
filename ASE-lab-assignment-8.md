@@ -24,11 +24,11 @@ Application takes the currency in USD and by clicking on convert button, given u
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/Home_page.png)
 
-* We need to enable the chrome plugin "Access-Control-Expose-Headers" to allow 
+* We need to enable the chrome plugin "Access-Control-Expose-Headers" for this application to run.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/Enabling.png)
 
-* Given input for conversion is 100.
+* Given USD input for conversion is 100.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/Home_page_Witn_input.png)
 
@@ -36,19 +36,19 @@ Application takes the currency in USD and by clicking on convert button, given u
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/Homw_page_With_results.png)
 
-* Below screenshots refers to the extracted json data through java servlets.
+* Below screenshots is the result of extracted json data through java servlets.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/Extracted_json_data.png)
 
-* Code to convert USD to EUR.
+* Code to convert the given USD amount to EUR.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/usdtoeur_code.PNG)
 
-* Code to convert USD to INR.
+* Code to convert the given USD amount to INR.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/usdtoinr_code.PNG)
 
-* Code to convert USD to KWD.
+* Code to convert the given USD amount to KWD.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/usdtokwd_code.PNG)
 
