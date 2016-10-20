@@ -6,7 +6,9 @@
 
 **Lab Assignment 8**
 
-Question 1: Implement a web server proxy (related to your own project) to integrate data from at least two Rest services.
+### Question 1:
+
+Implement a web server proxy (related to your own project) to integrate data from at least two Rest services.
 
 --> Implemented the following REST services.
 
@@ -18,56 +20,56 @@ Question 1: Implement a web server proxy (related to your own project) to integr
 
 Application takes the currency in USD and by clicking on convert button, given usd will be converted to INR,EUR and KWD.
 
-Following is the main page of the application.
+* Following is the main page of the application.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/Home_page.png)
 
-We need to enable the chrome plugin "Access-Control-Expose-Headers" to allow 
+* We need to enable the chrome plugin "Access-Control-Expose-Headers" to allow 
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/Enabling.png)
 
-Given input for conversion is 100.
+* Given input for conversion is 100.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/Home_page_Witn_input.png)
 
-After clicking on the convert button, usd amount will be converted to INR,EUR and KWD.
+* After clicking on the convert button, usd amount will be converted to INR,EUR and KWD.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/Homw_page_With_results.png)
 
-Below screenshots refers to the extracted json data through java servlets.
+* Below screenshots refers to the extracted json data through java servlets.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/Extracted_json_data.png)
 
-Code to convert USD to EUR.
+* Code to convert USD to EUR.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/usdtoeur_code.PNG)
 
-Code to convert USD to INR.
+* Code to convert USD to INR.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/usdtoinr_code.PNG)
 
-Code to convert USD to KWD.
+* Code to convert USD to KWD.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/usdtokwd_code.PNG)
 
-Code for creating the JSON file through java code.
+* Code for creating the JSON file through java code.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/JSON_extracting_code.PNG)
 
 2. Write at least two suitable Junit Test cases for the classes created.
 
-Failed Junit test case for USD to EUR conversion.
+* Failed Junit test case for USD to EUR conversion.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/failed_testcase_for_usdtoeur.png)
 
-Passes Junit test case for USD to EUR conversion.
+* Passed Junit test case for USD to EUR conversion.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/Passed_testcase_for_usdtoeur.png)
 
-Passed Junit test case for USD to INR conversion.
+* Passed Junit test case for USD to INR conversion.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/passed_testcase_for_usdtoinr.png)
 
-Passes Junit test case for USD to KWD conversion.
+* Passed Junit test case for USD to KWD conversion.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/passed_testcase_for_usdtokwd.png)
