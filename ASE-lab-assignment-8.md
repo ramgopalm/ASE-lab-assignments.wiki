@@ -16,11 +16,21 @@ Question 1: Implement a web server proxy (related to your own project) to integr
 
 3)Conversion of USD to KWD
 
-Home Page
+Application takes the currency in USD and by clicking on convert button, given usd will be converted to INR,EUR and KWD.
+
+Following is the main page of the application.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/Home_page.png)
 
+We need to enable the chrome plugin to allow 
+
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/Enabling.png)
+
+Given input for conversion is 100.
+
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/Home_page_Witn_input.png)
+
+After clicking on the convert button, usd amount will be converted to INR,EUR and KWD.
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/Homw_page_With_results.png)
 
