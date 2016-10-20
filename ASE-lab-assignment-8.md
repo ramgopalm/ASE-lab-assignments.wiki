@@ -56,7 +56,9 @@ Application takes the currency in USD and by clicking on convert button, given u
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/JSON_extracting_code.PNG)
 
-2. Write at least two suitable Junit Test cases for the classes created.
+### Question 2:
+
+Write at least two suitable Junit Test cases for the classes created.
 
 * Failed Junit test case for USD to EUR conversion.
 
