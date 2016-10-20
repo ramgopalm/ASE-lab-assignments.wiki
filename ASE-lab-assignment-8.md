@@ -8,9 +8,7 @@
 
 ### Question 1: Implement a web server proxy (related to your own project) to integrate data from at least two Rest services.
 
-Answer:
-
---> I have used 3 rest services:
+--> Implemented the following REST services.
 
 1)Conversion of USD to INR 
 
@@ -18,4 +16,28 @@ Answer:
 
 3)Conversion of USD to KWD
 
-MainPage
+Home Page
+
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/Home_page.png)
+
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/Home_page_Witn_input.png)
+
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/Homw_page_With_results.png)
+
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/Extracted_json_data.png)
+
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/usdtoeur_code.PNG)
+
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/usdtoinr_code.PNG)
+
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/usdtokwd_code.PNG)
+
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/JSON_extracting_code.PNG)
+
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/failed_testcase_for_usdtoeur.png)
+
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/Passed_testcase_for_usdtoeur.png)
+
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/passed_testcase_for_usdtoinr.png)
+
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/passed_testcase_for_usdtokwd.png)
