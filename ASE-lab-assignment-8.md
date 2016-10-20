@@ -4,9 +4,9 @@
 
 ### Class ID: 29
 
-### Lab Assignment 8::
+**Lab Assignment 8**
 
-### Question 1: Implement a web server proxy (related to your own project) to integrate data from at least two Rest services.
+Question 1: Implement a web server proxy (related to your own project) to integrate data from at least two Rest services.
 
 --> Implemented the following REST services.
 
