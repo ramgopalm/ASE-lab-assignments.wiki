@@ -1,12 +1,12 @@
-## Name: Sri Sai Narayana Ram Gopal Mangena
+### Name: Sri Sai Narayana Ram Gopal Mangena
 
-## UMKC ID: 16230843
+### UMKC ID: 16230843
 
-## Class ID: 29
+### Class ID: 29
 
-## Lab Assignment 8::
+### Lab Assignment 8::
 
-## Question 1: Implement a web server proxy (related to your own project) to integrate data from at least two Rest services.
+### Question 1: Implement a web server proxy (related to your own project) to integrate data from at least two Rest services.
 
 Answer:
 
