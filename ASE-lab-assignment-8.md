@@ -34,6 +34,8 @@ Home Page
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/JSON_extracting_code.PNG)
 
+2. Write at least two suitable Junit Test cases for the classes created.
+
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/failed_testcase_for_usdtoeur.png)
 
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab8/Documentation/Passed_testcase_for_usdtoeur.png)
