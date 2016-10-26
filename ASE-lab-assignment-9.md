@@ -32,7 +32,7 @@ The API's used in this application are <b>Clarifai API</b> and <b>Text to Speech
 <p align="center"><b>home.html started using client.js</b></p>
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/home.html%20on%20server.png)
 
-<p>* Home page of the application will run on 'http://127.0.0.1:8081/home.html'.</p>
+<p>* Home page of the application will run on <a href="http://127.0.0.1:8081/home.html">http://127.0.0.1:8081/home.html</a></p>
 <p align="center"><b>Home page</b></p>
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/home%20page.png)
 
