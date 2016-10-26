@@ -55,4 +55,10 @@ The API's used in this application are <b>Clarifai API</b> and <b>Text to Speech
 <p>* After giving the image url, press 'get tags' button.Then the application will return the tags related to the given input image.</p>
 <p align="center"><b>Tags related to the image.</b></p>
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/Results%20displayed%20on%20home%20page%20for%20input%202.png)
+
+<video width="320" height="240" controls>
+  <source src="https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/Image%20Tags%20and%20Text%20to%20Speech%20-%20Google%20Chrome%20-%20input1.mp4" type="video/mp4">
+  <source src="movie.ogg" type="video/ogg">
+  Your browser does not support the video tag.
+</video>
 </body>
