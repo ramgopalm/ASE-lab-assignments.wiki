@@ -36,7 +36,7 @@ The API's used in this application are <b>Clarifai API</b> and <b>Text to Speech
 <p align="center"><b>Home page</b></p>
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/home%20page.png)
 
-<p align="center"><b>Input image for application</b></p>
+<p align="center"><b>Input 1: Barack Obama image as input for application</b></p>
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/input1_obama.png)
 
 <p align="center"><b>Providing input image url in the text field.</b></p>
@@ -48,9 +48,9 @@ The API's used in this application are <b>Clarifai API</b> and <b>Text to Speech
 
 
 <p>* This application also converts the generated tags to speech by using text to speech api. Since speech can't be displayed through screenshots, i have included the following video that demonstrates the flow of the application by taking Barack obama image as input.</p>
-Link for the video: [Video that explains the flow of application with Barack obama image as input](https://www.dropbox.com/home/ASE_lab9?preview=Image+Tags+and+Text+to+Speech+-+Google+Chrome+-+input1.mp4)
+Link for the video: [Video of the application with Barack obama image as input](https://www.dropbox.com/home/ASE_lab9?preview=Image+Tags+and+Text+to+Speech+-+Google+Chrome+-+input1.mp4)
 
-<p align="center"><b>Input image for application</b></p>
+<p align="center"><b>Input 2:Sachin Tendulkar image as input for application</b></p>
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/Input%202%20sachin.png)
 
 <p align="center"><b>Providing input image url in the text field.</b></p>
@@ -61,6 +61,6 @@ Link for the video: [Video that explains the flow of application with Barack oba
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/Results%20displayed%20on%20home%20page%20for%20input%202.png)
 
 <p>* Video that demonstrates the flow of the application by taking Sachin Tendulkar image as input.</p>
-Link for the video: [Video that explains the flow of application with Sachin Tendulkar image as input](https://www.dropbox.com/home/ASE_lab9?preview=Image+Tags+and+Text+to+Speech+-+Google+Chrome-input2.mp4)
+Link for the video: [Video of the application with Sachin Tendulkar image as input](https://www.dropbox.com/home/ASE_lab9?preview=Image+Tags+and+Text+to+Speech+-+Google+Chrome-input2.mp4)
 
 </body>
