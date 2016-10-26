@@ -7,7 +7,40 @@
 <hr\>
 
 <h3><b>Objective:</b></h3>
-<p></p>
+<p>Main aim of this application is to create a private REST service that is Mashup of two public REST services.<br>
+The API's used in this application are <b>Clarifai API</b> and <b>Text to Speech API</b></p>
 
+<h3><b>API's used:</b></h3>
+<p><b>Clarifai API:</b> It takes an image or video as an input and it returns the tags related to the respective image or video</p>
+<p><b>Test to Speech API:</b> It takes text as input and it returns voice form of that text.</p><br>
+
+<h3><b>Tools and languages used:</b></h3>
+<p>* HTML,CSS,Javascript, Angular JS, Node JS.</p>
+<p>* WebStorm</p>
+
+<h3><b>Application:</b></h3>
+<p>This application takes an image url as an input and it returns tags related to that image and those tags will be converted to speech.Following screenshots explains the flow of the application.</p>
+
+<p>* In the server.js, server is created using http.createserver and it will wait for requests.</p>
+
+<p align="center"><b>Server connection started using server.js</b></p>
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/Running_Server.png)
+
+<p>* By using client.js, home.html will be called.</p>
+
+<p align="center"><b>home.html started using client.js</b></p>
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/home.html%20on%20server.png)
+
+<p>* Home page of the application will run on 'http://127.0.0.1:8081/index.html'.</p>
+<p align="center"><b>Home page</b></p>
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/home%20page.png)
+
+<p align="center"><b>Input image for application</b></p>
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/input1_obama.png)
+
+<p align="center"><b>Providing input image url in the text field.</b></p>
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/passing%20input1.png)
+
+<p>* After giving the image url, press 'get tags' button.Then the application will return the tags related to the given input image.</p>
 
 </body>
