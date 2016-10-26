@@ -12,7 +12,7 @@ The API's used in this application are <b>Clarifai API</b> and <b>Text to Speech
 
 <h3><b>API's used:</b></h3>
 <p><b>Clarifai API:</b> It takes an image or video as an input and it returns the tags related to the respective image or video</p>
-<p><b>Test to Speech API:</b> It takes text as input and it returns voice form of that text.</p><br>
+<p><b>Test to Speech API:</b> It takes text as input and it returns voice form of that text.</p>
 
 <h3><b>Tools and languages used:</b></h3>
 <p>* HTML,CSS,Javascript, Angular JS, Node JS.</p>
