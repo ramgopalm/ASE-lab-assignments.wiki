@@ -31,7 +31,7 @@ The API's used in this application are <b>Clarifai API</b> and <b>Text to Speech
 <p align="center"><b>home.html started using client.js</b></p>
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/home.html%20on%20server.png)
 
-<p>* Home page of the application will run on 'http://127.0.0.1:8081/index.html'.</p>
+<p>* Home page of the application will run on 'http://127.0.0.1:8081/home.html'.</p>
 <p align="center"><b>Home page</b></p>
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/home%20page.png)
 
@@ -42,5 +42,16 @@ The API's used in this application are <b>Clarifai API</b> and <b>Text to Speech
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/passing%20input1.png)
 
 <p>* After giving the image url, press 'get tags' button.Then the application will return the tags related to the given input image.</p>
+<p align="center"><b>Tags related to the image.</b></p>
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/Results%20displayed%20on%20home%20page.png)
 
+<p align="center"><b>Input image for application</b></p>
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/Input%202%20sachin.png)
+
+<p align="center"><b>Providing input image url in the text field.</b></p>
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/passing%20input2%20to%20home%20page%20for%20input%201.png)
+
+<p>* After giving the image url, press 'get tags' button.Then the application will return the tags related to the given input image.</p>
+<p align="center"><b>Tags related to the image.</b></p>
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/Results%20displayed%20on%20home%20page%20for%20input%202.png)
 </body>
