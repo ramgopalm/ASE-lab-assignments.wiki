@@ -46,7 +46,9 @@ The API's used in this application are <b>Clarifai API</b> and <b>Text to Speech
 <p align="center"><b>Tags related to the image.</b></p>
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/Results%20displayed%20on%20home%20page.png)
 
-
+<p>* Below screenshot refers to the code for the conversion of Text to Speech.</p>
+<p align="center"><b>Code for the conversion of Text to Speech</b></p>
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/Text_to_speech_code.png)
 <p>* This application also converts the generated tags to speech by using text to speech api. Since speech can't be displayed through screenshots, i have included the following video that demonstrates the flow of the application by taking Barack obama image as input.</p>
 Link for the video: [Video of the application with Barack obama image as input](https://www.dropbox.com/home/ASE_lab9?preview=Image+Tags+and+Text+to+Speech+-+Google+Chrome+-+input1.mp4)
 
