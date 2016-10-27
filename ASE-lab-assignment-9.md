@@ -52,6 +52,14 @@ The API's used in this application are <b>Clarifai API</b> and <b>Text to Speech
 <p>* This application also converts the generated tags to speech by using text to speech api. Since speech can't be displayed through screenshots, i have included the following video that demonstrates the flow of the application by taking Barack obama image as input.</p>
 Link for the video: [Video of the application with Barack obama image as input](https://www.dropbox.com/home/ASE_lab9?preview=Image+Tags+and+Text+to+Speech+-+Google+Chrome+-+input1.mp4)
 
+<p>* We can extract the json data separately by giving a specific image as input.</p>
+<p align="center"><b>Input for JSON data extraction</b></p>
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/input_image.jpg)
+<p align="center"><b>JSON data extracted by running server</b></p>
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/Retrieved_tags_on_browser.png)
+<p align="center"><b>JSON data extracted by running server</b></p>
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/Tags_retrieved.png)
+
 <p align="center"><b>Input 2:Sachin Tendulkar image as input for application</b></p>
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/Input%202%20sachin.png)
 
