@@ -27,41 +27,60 @@
 <p align="center"><b>Data created on mongo database</b></p>
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab10/Documentation/data_from_db.png)
 
-<p align="center"><b>Input 1: Barack Obama image as input for application</b></p>
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/input1_obama.png)
+<p>* Following screenshot is the login page of the application.</p>
+<p align="center"><b>Login page</b></p>
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab10/Documentation/login_page.png)
 
-<p align="center"><b>Providing input image url in the text field.</b></p>
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/passing%20input1.png)
+<p align="center"><b>Login page with credentials</b></p>
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab10/Documentation/login_page_with_credentials.png)
 
-<p>* After giving the image url, press 'get tags' button.Then the application will return the tags related to the given input image.</p>
-<p align="center"><b>Tags related to the image.</b></p>
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/Results%20displayed%20on%20home%20page.png)
+<p>* After logging in, application will be redirected to home page that contains the users details.</p>
+<p align="center"><b>Home page with details from database</b></p>
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab10/Documentation/home_page_with_data.png)
 
-<p>* Below screenshot refers to the code for the conversion of Text to Speech.</p>
-<p align="center"><b>Code for the conversion of Text to Speech</b></p>
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/Text_to_speech_code.png)
-<p>* This application also converts the generated tags to speech by using text to speech api. Since speech can't be displayed through screenshots, i have included the following video that demonstrates the flow of the application by taking Barack obama image as input.</p>
-Link for the video: [Video of the application with Barack obama image as input](https://www.dropbox.com/home/ASE_lab9?preview=Image+Tags+and+Text+to+Speech+-+Google+Chrome+-+input1.mp4)
 
-<p>* We can extract the json data separately by giving a specific image as input.</p>
-<p align="center"><b>Input for JSON data extraction</b></p>
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/input_image.jpg)
-<p align="center"><b>JSON data extracted by running server</b></p>
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/Retrieved_tags_on_browser.png)
-<p align="center"><b>JSON data extracted by running server</b></p>
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/Tags_retrieved.png)
+<p align="center"><b>New user registration</b></p>
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab10/Documentation/Registration_page_with_data__2.png)
 
-<p align="center"><b>Input 2:Sachin Tendulkar image as input for application</b></p>
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/Input%202%20sachin.png)
+<p align="center"><b>New user details in mongo database</b></p>
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab10/Documentation/data_from_db_2.png)
 
-<p align="center"><b>Providing input image url in the text field.</b></p>
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/passing%20input2%20to%20home%20page%20for%20input%201.png)
+<p>* After logging from the registered user,following screenshot is the home page of the application with users details.</p>
+<p align="center"><b>Home page with details from database</b></p>
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab10/Documentation/home_page_with_data.png)
 
-<p>* After giving the image url, press 'get tags' button.Then the application will return the tags related to the given input image.</p>
-<p align="center"><b>Tags related to the image.</b></p>
-![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab9/Documentation/Results%20displayed%20on%20home%20page%20for%20input%202.png)
+<p>* User details can be updated by giving the correct values and pressing the update button.</p>
+<p align="center"><b>Details to update the user</b></p>
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab10/Documentation/update_data_entry.png)
 
-<p>* Video that demonstrates the flow of the application by taking Sachin Tendulkar image as input.</p>
-Link for the video: [Video of the application with Sachin Tendulkar image as input](https://www.dropbox.com/home/ASE_lab9?preview=Image+Tags+and+Text+to+Speech+-+Google+Chrome-input2.mp4)
+<p align="center"><b>Successfully updated details message</b></p>
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab10/Documentation/Updated_Details_message.png)
+
+<p>* We can see the change in values after updating. Following screenshots corresponds to updated home page.</p>
+<p align="center"><b>Home page after updating values.</b></p>
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab10/Documentation/after_updation_1.png)
+
+<p align="center"><b>Details to update the user</b></p>
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab10/Documentation/update_Data_entry_2.png)
+
+<p align="center"><b>Successfully updated details message</b></p>
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab10/Documentation/updated_Details_message_2.png)
+
+<p>* We can see the change in values after updating. Following screenshots corresponds to updated home page.</p>
+<p align="center"><b>Home page after updating values.</b></p>
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab10/Documentation/after_updation_2.png)
+
+<p>* We can delete the user details by giving the email id of the user.</p>
+<p align="center"><b>Details to delete the user</b></p>
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab10/Documentation/deletion_entry.png)
+
+<p align="center"><b>Successfully Deleted the user details message</b></p>
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab10/Documentation/successful_Deletion.png)
+
+<p>* We can see the change in values after updating. Following screenshots corresponds to updated home page.</p>
+<p align="center"><b>Home page after updating values.</b></p>
+![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab10/Documentation/after_Deletion.png)
+
+
 
 </body>
