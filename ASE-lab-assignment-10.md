@@ -77,8 +77,8 @@
 <p align="center"><b>Successfully Deleted the user details message</b></p>
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab10/Documentation/successful_Deletion.png)
 
-<p>* We can see the change in values after updating. Following screenshots corresponds to updated home page.</p>
-<p align="center"><b>Home page after updating values.</b></p>
+<p>* We can see the change in number of users after deleting. Following screenshots corresponds to updated home page after deleting a user.</p>
+<p align="center"><b>Home page after deleting user.</b></p>
 ![](https://github.com/ramgopalm/ASE-lab-assignments/blob/master/Lab10/Documentation/after_Deletion.png)
 
 
